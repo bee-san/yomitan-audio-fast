@@ -19,6 +19,7 @@
   <img alt="Tested on Windows 11" src="https://img.shields.io/badge/tested-Windows%2011-2563eb">
   <img alt="743,634 parity cases with zero mismatches" src="https://img.shields.io/badge/parity-743%2C634%20cases%20%E2%80%A2%200%20mismatches-0891b2">
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-f97316"></a>
+  <a href="https://discord.skerritt.blog"><img alt="Discord" src="https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord"></a>
 </p>
 
 1. Install https://github.com/yomidevs/local-audio-yomichan
